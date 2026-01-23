@@ -54,8 +54,15 @@ int main() {
         break;
 
         case 3:
+            float zahl1;
+            float zahl2;
             cout << "Gruppenmitglied 1 kann hier die Multiplikation implementieren."  << endl;
             // hier die Funktion für die Multiplikation einfügen
+            cout << "Zahl 1 eingeben: "  << endl;
+            cin >> zahl1;
+            cout << "Zahl 2 eingeben: "  << endl;
+            cin >> zahl2;
+            cout << zahl1 << " * " << zahl2 << "= " << zahl1*zahl2 << endl;
             break;
 
         case 4:
